@@ -1,18 +1,6 @@
 # ESP32-S3_TOUCHSCREEN
 
-A TFT_ESPI dialpad example implementation for the ILI9341 touchscreen display running on an ESP32-S3 microcontroller, with Wokwi simulation support and PlatformIO configuration.
-
-## Overview
-
-This project demonstrates how to create an interactive touchscreen dialpad UI using the TFT_ESPI library. It's designed for the ESP32-S3 microcontroller paired with an ILI9341 TFT display, and includes simulation capabilities for testing without physical hardware.
-
-## Features
-
-- **ESP32-S3 Support**: Optimized for the ESP32-S3 microcontroller
-- **ILI9341 Display Control**: Uses the TFT_ESPI library for efficient display management
-- **Dialpad UI**: Interactive touchscreen dialpad example implementation
-- **Wokwi Simulation**: Browser-based simulation for rapid prototyping and testing
-- **PlatformIO Integration**: Pre-configured for streamlined development workflow
+The TFT_ESPI dialpad example for the ILI9341 touchscreen display running on an ESP32-S3 microcontroller, with Wokwi simulation support and PlatformIO configuration.
 
 ## Getting Started
 
@@ -48,13 +36,13 @@ To test the project using Wokwi simulation:
 
 - ESP32-S3 Development Board
 - ILI9341 TFT Display with touch support
-- Appropriate connection pins configured for your setup
+- Appropriate connection pins configured for your setup (check the TFT_ESPI User_Setups in /include)
 
 ## Usage
 
 Once uploaded to your ESP32-S3:
 
-1. The dialpad UI will initialize on the ILI9341 display
+1. The dialpad UI will initialise on the ILI9341 display
 2. Touch the dialpad buttons to interact with the interface
 3. The touchscreen input is processed by the TFT_ESPI library
 
